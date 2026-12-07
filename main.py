@@ -9,7 +9,7 @@ while proba < max_prob:
     gracz = input(f"Próba {proba + 1}/{max_prob} — Zgadnij liczbę (4 cyfry): ").strip()
 
     if not gracz.isdigit():
-        print("To nie wordle bialasie")
+        print("To nie wordle")
         continue
 
     if len(gracz) != 4:
